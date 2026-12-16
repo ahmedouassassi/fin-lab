@@ -1,0 +1,21 @@
+:root { --bg:#060911; --card:rgba(15,23,42,.74); --border:rgba(148,163,184,.16); --text:#f1f5f9; --muted:#94a3b8; --cyan:#38bdf8; --emerald:#10b981; --amber:#f59e0b; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,-apple-system,sans-serif; color:var(--text); background:var(--bg); background-image:radial-gradient(circle at 12% 10%,rgba(56,189,248,.14),transparent 38%),radial-gradient(circle at 88% 15%,rgba(16,185,129,.12),transparent 40%),radial-gradient(rgba(148,163,184,.12) 1px,transparent 1px); background-size:100% 100%,100% 100%,22px 22px; min-height:100vh; }
+.wrap { max-width:1120px; margin:0 auto; padding:22px 18px 54px; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:16px; border-bottom:1px solid var(--border); margin-bottom:22px; }
+h1 { font-size:1.45rem; margin:0; background:linear-gradient(135deg,#fff,var(--cyan)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.sub { color:var(--muted); font-size:.88rem; margin:4px 0 0; }
+.nav a { color:var(--muted); text-decoration:none; font-size:.88rem; margin-left:16px; }
+.grid { display:grid; grid-template-columns:.85fr 1.15fr; gap:18px; }
+@media (max-width:860px) { .grid { grid-template-columns:1fr; } }
+.card { background:var(--card); backdrop-filter:blur(12px); border:1px solid var(--border); border-radius:16px; padding:20px; }
+.card h2 { font-size:1.05rem; margin:0 0 12px; color:var(--cyan); }
+label { display:flex; justify-content:space-between; font-size:.82rem; color:var(--muted); margin:12px 0 4px; }
+label strong { color:var(--text); }
+input[type=range] { width:100%; accent-color:var(--cyan); }
+.metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:14px; }
+.metric { background:rgba(6,9,17,.65); border:1px solid var(--border); border-radius:10px; padding:10px 8px; text-align:center; }
+.metric .v { font-size:1.05rem; font-weight:700; }
+.metric .k { font-size:.72rem; color:var(--muted); }
+canvas { width:100%; height:250px; background:rgba(6,9,17,.75); border:1px solid var(--border); border-radius:12px; display:block; }
+.legend { display:flex; gap:14px; font-size:.78rem; color:var(--muted); margin-top:10px; flex-wrap:wrap; }
